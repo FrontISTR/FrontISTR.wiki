@@ -15,18 +15,18 @@
 
 ## マニュアル
 
-  - [FrontISTR ver. 5.0 インストールマニュアル](01_install/install_00/index.html)
-  - [FrontISTR ver. 5.0 理論マニュアル](02_theory/theory_00/index.html)
-  - [FrontISTR ver. 5.0 解析マニュアル](03_analysis/analysis_00/index.html)
+  - [FrontISTR ver. 5.0 インストールマニュアル](install_00/index.html)
+  - [FrontISTR ver. 5.0 理論マニュアル](theory_00/index.html)
+  - [FrontISTR ver. 5.0 解析マニュアル](analysis_00/index.html)
 
 ## チュートリアル例題
 
-  - [FrontISTR ver. 5.0 チュートリアルマニュアル](04_tutorial/tutorial_00/index.html)
-  - [FrontISTR ver. 5.0 例題マニュアル](05_example/example_00/index.html)
+  - [FrontISTR ver. 5.0 チュートリアルマニュアル](tutorial_00/index.html)
+  - [FrontISTR ver. 5.0 例題マニュアル](example_00/index.html)
 
 ## リリースノート
 
-  - [FrontISTR ver. 5.0 リリースノート](06_release_note/00_release_note/index.html)
+  - [FrontISTR ver. 5.0 リリースノート](00_release_note/index.html)
 
 ## チートシート (コマンド早見表)
 
