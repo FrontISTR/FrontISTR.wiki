@@ -15,14 +15,14 @@
 
 ## マニュアル
 
-  - [FrontISTR ver. 5.0 インストールマニュアル](install_00/index.html)
-  - [FrontISTR ver. 5.0 理論マニュアル](theory_00/index.html)
-  - [FrontISTR ver. 5.0 解析マニュアル](analysis_00/index.html)
+  - [FrontISTR ver. 5.0 インストールマニュアル](install_00)
+  - [FrontISTR ver. 5.0 理論マニュアル](theory_00)
+  - [FrontISTR ver. 5.0 解析マニュアル](analysis_00)
 
 ## チュートリアル例題
 
-  - [FrontISTR ver. 5.0 チュートリアルマニュアル](tutorial_00/index.html)
-  - [FrontISTR ver. 5.0 例題マニュアル](example_00/index.html)
+  - [FrontISTR ver. 5.0 チュートリアルマニュアル](tutorial_00)
+  - [FrontISTR ver. 5.0 例題マニュアル](example_00)
 
 ## リリースノート
 
