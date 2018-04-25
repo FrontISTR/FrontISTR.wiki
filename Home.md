@@ -11,7 +11,9 @@
 | ソフトウェア名称 | FrontISTR |
 | バージョン | 5.0 |
 | ライセンス形態 | MIT License |
-| 問い合わせ先 | FrontISTR研究会<br> 〒277-8563 千葉県柏市柏の葉5-1-5<br> 東京大学大学院新領域創成科学研究科 奥田研究室（気付）<br> E-mail：fstr_seminar@multi.k.u-tokyo.ac.jp |
+| 問い合わせ先 | 一般社団法人FrontISTR Commons<br>
+〒113-0032 東京都文京区弥生二丁目１１番１６号<br>
+（東京大学大学院工学系研究科 総合研究機構内）<br> E-mail：support  (at-mark) frontistr.org |
 
 ## マニュアル
 
